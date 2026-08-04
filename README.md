@@ -76,7 +76,7 @@ Reusable Python and Bash utilities for Linux health checks, disk monitoring, ser
 
 ## Connect With Me
 
-* LinkedIn: Add your LinkedIn profile link here
+* LinkedIn: https://www.linkedin.com/in/amin-salimi-a9408298/
 * Location: Germany
 
 ---
