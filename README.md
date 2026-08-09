@@ -7,7 +7,6 @@
 **Linux · Kubernetes · Cloud · Virtualization · NVIDIA GPU Infrastructure · Automation**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-aminmsalimi.github.io-83d13d?style=for-the-badge&logo=githubpages&logoColor=white)](https://aminmsalimi.github.io)
-[![CV](https://img.shields.io/badge/Download-CV-111111?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://aminmsalimi.github.io/Amin-Salimi-CV.pdf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Amin%20Salimi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amin-salimi-a9408298/)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:inbox.salimi@gmail.com)
 
@@ -164,7 +163,6 @@ Alongside public tools, I build generalized hands-on labs and small utilities ar
 ## 🤝 Connect With Me
 
 - 🌐 **Portfolio:** [aminmsalimi.github.io](https://aminmsalimi.github.io)
-- 📄 **CV:** [Download PDF](https://aminmsalimi.github.io/Amin-Salimi-CV.pdf)
 - 💼 **LinkedIn:** [Amin Salimi](https://www.linkedin.com/in/amin-salimi-a9408298/)
 - 🐙 **GitHub:** [@aminmsalimi](https://github.com/aminmsalimi)
 - ✉️ **Email:** [inbox.salimi@gmail.com](mailto:inbox.salimi@gmail.com)
