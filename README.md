@@ -1,234 +1,71 @@
-<h1 align="center">Hi, I'm Amin Salimi </h1>
+<div align="center">
 
-<h3 align="center">
-Cloud & Infrastructure Engineer
-</h3>
+# Amin Salimi
 
-<p align="center">
-Linux • Kubernetes • AWS • Virtualization • NVIDIA GPU Infrastructure
-</p>
+### Cloud & Infrastructure Engineer
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/amin-salimi-a9408298/">
-    <img
-      src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"
-      alt="LinkedIn"
-    >
-  </a>
-  <a href="mailto:inbox.salimi@gmail.com">
-    <img
-      src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white"
-      alt="Email"
-    >
-  </a>
-  <img
-    src="https://img.shields.io/badge/Location-Dortmund%2C_Germany-333333?style=flat-square&logo=googlemaps&logoColor=white"
-    alt="Location"
-  >
-</p>
+Linux · Kubernetes · AWS · Virtualization · NVIDIA GPU Infrastructure
+
+[Portfolio](https://aminmsalimi.github.io) · [MIGOps](https://github.com/aminmsalimi/migops) · [LinkedIn](https://www.linkedin.com/in/amin-salimi-a9408298/) · [Email](mailto:inbox.salimi@gmail.com)
+
+</div>
 
 ---
 
-## 👨‍💻 About Me
+## About
 
-I am a Cloud and IT Infrastructure professional based in Germany, with hands-on experience in Linux systems, virtualization, cloud platforms, Kubernetes, server hardware, networking, and NVIDIA GPU infrastructure.
+I am a Cloud and IT Infrastructure professional based in Germany, with hands-on experience across **Linux systems, cloud platforms, virtualization, Kubernetes, networking, enterprise servers, and NVIDIA GPU infrastructure**.
 
-My work focuses on deploying, operating, troubleshooting, and improving infrastructure across on-premises, cloud, edge, and containerized environments.
+My work focuses on deploying, operating, troubleshooting, and improving infrastructure across **on-premises, cloud, edge, and containerized environments**. I also enjoy turning repetitive operational work into small, understandable tools and documented workflows.
 
-- Managing Linux servers and virtualization environments
-- Deploying Kubernetes clusters and containerized workloads
-- Operating AWS cloud infrastructure and IAM permissions
-- Automating infrastructure tasks with Python and Bash
-- Configuring NVIDIA GPUs, drivers, CUDA, and GPU passthrough
-- Troubleshooting RAID, LVM, storage, networking, and system performance
-- Supporting edge computing, 5G, latency, and quality-of-service environments
-- Working with Dell and HPE enterprise server hardware
+- Linux server administration, troubleshooting, RAID/LVM, storage, and system performance
+- Kubernetes clusters, containers, workload deployment, and operational troubleshooting
+- AWS infrastructure, EC2, IAM, and cloud operations
+- Python and Bash automation for infrastructure tasks and health checks
+- NVIDIA GPUs, drivers, CUDA, MIG, GPU passthrough, and GPU diagnostics
+- Virtualization and private-cloud environments
+- Networking, edge computing, 5G, latency, and QoS environments
+- Dell and HPE enterprise server hardware
 
----
+## Featured Work
 
-## ⚙️ Tech Stack
+### [MIGOps](https://github.com/aminmsalimi/migops) — Public
 
-### Core
+A Linux CLI for safer NVIDIA Multi-Instance GPU operations, planning, validation, lifecycle management, and troubleshooting.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-121011?style=flat-square&logo=gnubash&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![YAML](https://img.shields.io/badge/YAML-CB171E?style=flat-square&logo=yaml&logoColor=white)
+`Python` `NVIDIA MIG` `Linux` `CLI`
 
-### Operating Systems
+### GPUDiag — In development
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows11&logoColor=white)
+A practical GPU node diagnostics toolkit focused on GPU health, telemetry, error detection, GPU fabric status, and operator-friendly reporting.
 
-### Cloud
+`NVIDIA GPU` `NVML` `DCGM` `Linux`
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Amazon EC2](https://img.shields.io/badge/Amazon_EC2-FF9900?style=flat-square&logo=amazonec2&logoColor=white)
-![AWS IAM](https://img.shields.io/badge/AWS_IAM-DD344C?style=flat-square&logo=amazonwebservices&logoColor=white)
+## Technical Toolbox
 
-### Containers & Orchestration
+| Area | Technologies |
+|---|---|
+| **Systems & Automation** | Linux, Ubuntu, Windows, Python, Bash, Git, YAML |
+| **Cloud** | AWS, EC2, IAM |
+| **Containers & Orchestration** | Docker, Kubernetes, K3s, Rancher |
+| **Virtualization & Private Cloud** | Proxmox, VMware, OpenStack, OpenNebula |
+| **GPU & AI Infrastructure** | NVIDIA GPU, CUDA, MIG, GPU passthrough, NVML, DCGM |
+| **Servers & Storage** | Dell, HPE, RAID, LVM |
+| **Networking & Edge** | TCP/IP, VLAN, 5G, Edge Computing, QoS |
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![K3s](https://img.shields.io/badge/K3s-FFC61C?style=flat-square&logo=k3s&logoColor=black)
-![Rancher](https://img.shields.io/badge/Rancher-0075A8?style=flat-square&logo=rancher&logoColor=white)
+## Certifications
 
-### Virtualization & Private Cloud
+- **NVIDIA Certified Associate — AI Infrastructure & Operations**
+- **VMware Certified Professional — Data Center Virtualization 2022**
 
-![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white)
-![VMware](https://img.shields.io/badge/VMware-607078?style=flat-square&logo=vmware&logoColor=white)
-![OpenStack](https://img.shields.io/badge/OpenStack-ED1944?style=flat-square&logo=openstack&logoColor=white)
-![OpenNebula](https://img.shields.io/badge/OpenNebula-0097C2?style=flat-square&logo=opennebula&logoColor=white)
+## Current Focus
 
-### AI & GPU Infrastructure
+**GPU & AI infrastructure · Kubernetes · Linux operations · Cloud/platform engineering · Infrastructure automation · Reliability · Edge/5G systems**
 
-![NVIDIA](https://img.shields.io/badge/NVIDIA_GPU-76B900?style=flat-square&logo=nvidia&logoColor=white)
-![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
-![GPU Passthrough](https://img.shields.io/badge/GPU_Passthrough-333333?style=flat-square&logo=nvidia&logoColor=76B900)
-![AI Infrastructure](https://img.shields.io/badge/AI_Infrastructure-5C2D91?style=flat-square&logo=nvidia&logoColor=white)
+## Connect
 
-### Servers & Storage
-
-![Dell](https://img.shields.io/badge/Dell_Servers-0672CE?style=flat-square&logo=dell&logoColor=white)
-![HPE](https://img.shields.io/badge/HPE_Servers-01A982?style=flat-square&logo=hewlettpackardenterprise&logoColor=white)
-![RAID](https://img.shields.io/badge/RAID-Storage-555555?style=flat-square&logo=linux&logoColor=white)
-![LVM](https://img.shields.io/badge/LVM-Storage_Management-A81D33?style=flat-square&logo=linux&logoColor=white)
-
-### Networking & Edge
-
-![TCP/IP](https://img.shields.io/badge/TCP%2FIP-Networking-00599C?style=flat-square)
-![VLAN](https://img.shields.io/badge/VLAN-Networking-0078D4?style=flat-square)
-![5G](https://img.shields.io/badge/5G-Networking-6A1B9A?style=flat-square)
-![Edge Computing](https://img.shields.io/badge/Edge_Computing-FF6F00?style=flat-square)
-![QoS](https://img.shields.io/badge/Quality_of_Service-00897B?style=flat-square)
+[Portfolio](https://aminmsalimi.github.io) · [LinkedIn](https://www.linkedin.com/in/amin-salimi-a9408298/) · [Email](mailto:inbox.salimi@gmail.com)
 
 ---
 
-## 🚀 Portfolio Roadmap
-
-I am currently building a public portfolio based on generalized infrastructure labs and automation projects.
-
-### 🌐 Network Availability Monitor
-
-A Python-based monitoring toolkit for checking HTTP services, TCP connectivity, uptime, downtime, and network availability.
-
-**Planned components:**
-
-- HTTP endpoint monitoring
-- TCP port availability checks
-- Uptime and downtime logging
-- Timeout and exception handling
-- YAML-based configuration
-- Automatic startup with systemd
-- Structured output and reports
-
----
-
-### ☸️ Kubernetes Infrastructure Lab
-
-A practical Kubernetes environment demonstrating cluster deployment, workload management, networking, scaling, and troubleshooting.
-
-**Planned components:**
-
-- One control-plane node and two worker nodes
-- Deployments and services
-- Multi-replica applications
-- ConfigMaps and Secrets examples
-- Resource requests and limits
-- Ingress configuration
-- Architecture documentation
-- Troubleshooting scenarios
-
----
-
-### 🟢 GPU Server Validation Toolkit
-
-A collection of scripts for validating NVIDIA GPU servers and preparing systems for AI workloads.
-
-**Planned components:**
-
-- NVIDIA driver validation
-- CUDA availability checks
-- GPU temperature and memory monitoring
-- `nvidia-smi` output parsing
-- Container GPU access validation
-- JSON-based health reports
-- Exit codes for monitoring platforms
-
----
-
-### 🐧 Linux Operations Toolkit
-
-Reusable Bash and Python utilities for Linux server administration and infrastructure operations.
-
-**Planned components:**
-
-- CPU, memory, and disk monitoring
-- Service status checks
-- RAID health checks
-- LVM validation
-- Backup verification
-- System inventory reports
-- Log collection and analysis
-
----
-
-## 🏅 Certifications
-
-### NVIDIA Certified Associate
-
-![NVIDIA](https://img.shields.io/badge/NVIDIA-Certified_Associate-76B900?style=flat-square&logo=nvidia&logoColor=white)
-
-**AI Infrastructure and Operations**
-
-### VMware Certified Professional
-
-![VMware](https://img.shields.io/badge/VMware-VCP--DCV_2022-607078?style=flat-square&logo=vmware&logoColor=white)
-
-**Data Center Virtualization 2022**
-
----
-
-## 🎯 Current Focus
-
-- Cloud and Platform Engineering
-- Kubernetes Infrastructure
-- Linux Systems Administration
-- Infrastructure Automation
-- NVIDIA GPU Infrastructure
-- AI and HPC Infrastructure
-- Infrastructure Reliability
-- Edge Computing and 5G Systems
-
----
-
-## 🤝 Connect With Me
-
-<p>
-  <a href="https://www.linkedin.com/in/amin-salimi-a9408298/">
-    <img
-      src="https://img.shields.io/badge/LinkedIn-Amin_Salimi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
-      alt="LinkedIn"
-    >
-  </a>
-</p>
-
-<p>
-  <a href="mailto:inbox.salimi@gmail.com">
-    <img
-      src="https://img.shields.io/badge/Email-inbox.salimi%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"
-      alt="Email"
-    >
-  </a>
-</p>
-
----
-
-<p align="center">
-  <i>
-    This profile contains personal lab projects and generalized technical examples.
-    No confidential employer, customer, or production information is included.
-  </i>
-</p>
+<sub>Public projects and examples are intentionally generalized and contain no confidential employer, customer, or production information.</sub>
